@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Homegrown Daily Brief</title>
+    <link>https://vigilantgardner.github.io/daybrief-feed/Vi63TVkHX1uA</link>
+    <description>Nick's daily plan: route, visits, priorities.</description>
+    <language>en-us</language>
+    <item>
+      <title>Daybrief Feed Test</title>
+      <description>One-time setup test episode.</description>
+      <enclosure url="https://vigilantgardner.github.io/daybrief-feed/Vi63TVkHX1uA/episodes/daybrief-2026-07-05.mp3" length="51984" type="audio/mpeg"/>
+      <guid isPermaLink="false">daybrief-2026-07-05.mp3</guid>
+      <pubDate>Sun, 05 Jul 2026 14:43:56 -0400</pubDate>
+    </item>
+  </channel>
+</rss>
